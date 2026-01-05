@@ -15,10 +15,10 @@ nav{
     font-family: Cinzel;
     justify-content: space-around;
     align-items: center;
-    background-color:#1a1a1a;
+    background: color #000;;
     color: #f6f6f6;
     height: 70px;
-    position: fixed; 
+    /* position: fixed;  */
     top: 0;          
     width: 100%;     
     z-index: 1000;
@@ -102,4 +102,22 @@ nav ul li a:hover{
         display: flex;
         justify-content:center;
         align-items: baseline;
+}
+
+#resumeb{
+    padding: 10px 20px;
+    background-color: rgb(65, 96, 169);
+    color: #1a1a1a;
+    border: 2px solid #1a1a1a;
+    font-size: 1.2vw;
+    height: 40px;
+    width: 120px;
+}
+#resumeb:hover{
+    width: 130px;
+    color: #1a1a1a;
+    background-color: #1a2f5e;
+}
+#para{
+    color: #FDF4DC;
 }
