@@ -1,0 +1,73 @@
+
+
+/* css for education slide */
+.education {
+  padding: 10px 20px ;
+  background: #000;
+  color: #fff;
+}
+
+.education h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+}
+
+.timeline {
+  position: relative;
+  max-width: 800px;
+  margin: auto;
+  padding-left: 30px;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 10px;
+  top: 0;
+  width: 3px;
+  height: 100%;
+  background: #38bdf8;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -2px;
+  top: 8px;
+  width: 15px;
+  height: 15px;
+  background: #38bdf8;
+  border-radius: 50%;
+}
+
+.timeline-content {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 8px;
+  margin-left: 30px;
+  transition: transform 0.3s ease;
+}
+
+.timeline-content:hover {
+  transform: translateX(5px);
+}
+
+.timeline-content h3 {
+  margin: 0;
+  color: #38bdf8;
+}
+
+.timeline-date {
+  font-size: 0.9rem;
+  color: #cbd5f5;
+}
+
+.timeline-content p {
+  margin: 5px 0;
+  color: #e5e7eb;
+}
